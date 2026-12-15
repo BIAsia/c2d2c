@@ -1,5 +1,8 @@
 # c2d2c
 
+[![skills.sh](https://www.skills.sh/b/BIAsia/c2d2c)](https://skills.sh/BIAsia/c2d2c)
+[![license](https://img.shields.io/github/license/BIAsia/c2d2c?color=blue)](LICENSE)
+
 **Code-to-design-to-code.** Three skills that close the loop between Figma and a production codebase, plus an optional Token Sync Figma plugin. The name is the shape: `c2d` and `d2c` are the two arcs; `ds-govern` is the outer ring that keeps the loop from drifting apart.
 
 ## Use
